@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Cleison",
+        "disciplina": "Psicologia",
+        "nota_final": "9"
+    },
+    {
+        "nome": "Douglas",
+        "disciplina": "Tijolo",
+        "nota_final": "4"
+    },
+    {
+        "nome": "Cleison",
+        "disciplina": "Praia",
+        "nota_final": "4"
+    }
+]

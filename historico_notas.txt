@@ -1,0 +1,2 @@
+Aluno(a): Cleison | Nota final: 10
+Aluno(a): Douglas | Nota final: 8.5
